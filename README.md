@@ -1,5 +1,3 @@
-# Pisti
-
 # 🃏 Pişti — Java Swing Masaüstü Kart Oyunu
 
 **Pişti**, klasik Türk kart oyunu Pişti'nin nesne yönelimli programlama (OOP) prensipleriyle Java ve Java Swing kullanılarak geliştirilmiş masaüstü sürümüdür. Oyuncu ile yapay zeka (bilgisayar) rakibi arasında gerçek oyun kurallarına, puanlama sistemine ve sıra zamanlamasına dayalı bir oyun deneyimi sunar.
